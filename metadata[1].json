@@ -1,0 +1,5 @@
+{
+  "name": "CloudCart",
+  "description": "A scalable three-tier e-commerce platform with integrated product catalog, cart management, and order processing.",
+  "requestFramePermissions": []
+}
